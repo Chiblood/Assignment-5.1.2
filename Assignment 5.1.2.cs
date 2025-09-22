@@ -18,7 +18,7 @@ public class Program
         Console.WriteLine($"The sum of the digits of the number {number} is : {sum}");
     }
 
-    public static int SumOfDigits(int num)
+    public static int SumOfDigits(int num) // time O(n), memory O(1)
     {
         int sum = 0;
         while (num != 0)
